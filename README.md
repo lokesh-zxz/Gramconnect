@@ -1,4 +1,4 @@
-# GramConnect Sync 4.0
+# GramConnect4.0
 
 An Android guide to rural welfare schemes in Tamil Nadu. Browse schemes in English or Tamil, check potential eligibility, bookmark schemes, and track document preparation. Official portals handle applications. GramConnect is an independent student project.
 
