@@ -1,0 +1,1 @@
+{"name":"gramconnect-sync","version":"4.0.0","private":true,"scripts":{"test":"node test-ui.cjs && node verify.cjs"},"devDependencies":{"jsdom":"26.1.0"}}
